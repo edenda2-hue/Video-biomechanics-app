@@ -1,0 +1,7 @@
+# Heavy media stays out of git (originals are kept by Eden)
+raw/**/*.mp4
+raw/**/*.mov
+ai/**/*.mp4
+projects/**/previews/
+projects/**/frames/
+__pycache__/
